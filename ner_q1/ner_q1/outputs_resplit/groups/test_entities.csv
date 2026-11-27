@@ -1,0 +1,374 @@
+split,sent_id,start,end,type,text,count_train,all,seen,unseen,rare_k1,rare_k2,frequent,seen_anytype,unseen_anytype,unseen_partial,unseen_novel,oov_emb,iv_emb,oov_train,iv_train,rarew_1to2,freqw_3plus
+test,0,4,5,group,AHFA,0,True,False,True,False,False,False,False,True,False,True,True,False,True,False,False,False
+test,1,2,3,creative-work,VMA,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,5,0,1,corporation,MetroPCS,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,8,2,3,person,snoop,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,9,2,3,location,S.F.,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,10,4,5,creative-work,#BattlestarGalactica,0,True,False,True,False,False,False,False,True,False,True,True,False,True,False,False,False
+test,10,16,18,creative-work,#StarWars #TheCloneWars,0,True,False,True,False,False,False,False,True,False,True,True,False,True,False,False,False
+test,11,11,12,person,spencer,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,11,13,14,creative-work,iCarly,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,11,15,17,person,Crazy Steve,0,True,False,True,False,False,False,False,True,True,False,False,True,False,True,False,True
+test,11,18,19,person,Carly,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,11,20,21,person,Megan,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,11,22,23,person,Josh,1,True,True,False,True,True,False,True,False,False,False,False,True,False,True,True,False
+test,13,6,7,person,JFK,4,True,True,False,False,False,True,True,False,False,False,False,True,False,True,False,True
+test,14,10,11,corporation,Twitter,31,True,True,False,False,False,True,True,False,False,False,False,True,False,True,False,True
+test,21,14,15,location,Chicago,6,True,True,False,False,False,True,True,False,False,False,False,True,False,True,False,True
+test,30,0,2,person,Jan Brewer,0,True,False,True,False,False,False,False,True,True,False,False,True,True,False,False,False
+test,32,3,5,location,St Johns,1,True,True,False,True,True,False,True,False,False,False,False,True,False,True,True,False
+test,32,6,7,location,ASPEN,1,True,True,False,True,True,False,True,False,False,False,False,True,False,True,True,False
+test,34,15,17,person,the Rza,0,True,False,True,False,False,False,False,True,True,False,False,True,True,False,False,False
+test,39,4,5,location,london,6,True,True,False,False,False,True,True,False,False,False,False,True,False,True,False,True
+test,41,14,16,person,Scooter Braun,2,True,True,False,False,True,False,True,False,False,False,False,True,False,True,True,False
+test,48,0,1,person,Jessum,0,True,False,True,False,False,False,False,True,False,True,True,False,True,False,False,False
+test,54,4,6,creative-work,JENNIFERS BODY,0,True,False,True,False,False,False,False,True,True,False,False,True,True,False,False,False
+test,57,12,13,person,Matt,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,61,4,5,group,V-I-K-I-N-G-S,0,True,False,True,False,False,False,False,True,False,True,True,False,True,False,False,False
+test,65,0,1,corporation,Playboy,2,True,True,False,False,True,False,True,False,False,False,False,True,False,True,True,False
+test,65,5,6,location,Slovenia,1,True,True,False,True,True,False,True,False,False,False,False,True,False,True,True,False
+test,65,7,8,corporation,Playboy,2,True,True,False,False,True,False,True,False,False,False,False,True,False,True,True,False
+test,66,7,8,location,SF,0,True,False,True,False,False,False,False,True,False,True,False,True,False,True,True,False
+test,66,9,11,location,San Mateo,0,True,False,True,False,False,False,False,True,True,False,False,True,True,False,False,False
+test,67,2,3,group,Maunalua,0,True,False,True,False,False,False,False,True,False,True,True,False,True,False,False,False
+test,68,15,16,location,corbin,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,75,20,21,location,Elements,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,77,3,4,group,AstronomersWithoutBorders,0,True,False,True,False,False,False,False,True,False,True,True,False,True,False,False,False
+test,78,13,14,location,NYC,2,True,True,False,False,True,False,True,False,False,False,False,True,False,True,False,True
+test,78,19,21,location,Central Park,0,True,False,True,False,False,False,False,True,True,False,False,True,True,False,False,False
+test,79,3,4,location,Brazil,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,79,15,18,creative-work,Knight and Day,0,True,False,True,False,False,False,False,True,True,False,False,True,True,False,False,False
+test,83,0,2,group,Chicago Blackhawks,0,True,False,True,False,False,False,False,True,True,False,False,True,True,False,False,False
+test,83,4,6,person,Stan Bowman,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,83,7,9,person,Cristobal Huet,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,86,8,9,location,SF,0,True,False,True,False,False,False,False,True,False,True,False,True,False,True,True,False
+test,86,10,11,location,LA,2,True,True,False,False,True,False,True,False,False,False,False,True,False,True,False,True
+test,86,18,19,corporation,AMerican,0,True,False,True,False,False,False,False,True,True,False,False,True,False,True,True,False
+test,86,22,23,location,NYC,2,True,True,False,False,True,False,True,False,False,False,False,True,False,True,False,True
+test,87,6,7,location,Pakistan,1,True,True,False,True,True,False,True,False,False,False,False,True,False,True,True,False
+test,87,8,9,location,England,2,True,True,False,False,True,False,True,False,False,False,False,True,False,True,True,False
+test,87,10,11,location,LONDON,6,True,True,False,False,False,True,True,False,False,False,False,True,False,True,False,True
+test,87,15,16,corporation,Reuters,1,True,True,False,True,True,False,True,False,False,False,False,True,False,True,True,False
+test,87,18,20,person,Umar Gul,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,88,14,15,corporation,tumblr,1,True,True,False,True,True,False,True,False,False,False,False,True,False,True,True,False
+test,89,3,4,corporation,skype,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,93,14,16,person,Scooter Braun,2,True,True,False,False,True,False,True,False,False,False,False,True,False,True,True,False
+test,110,3,4,group,VMB,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,110,20,22,location,HSBC center,0,True,False,True,False,False,False,False,True,True,False,False,True,False,True,True,False
+test,112,8,10,location,Chapel Hill,1,True,True,False,True,True,False,True,False,False,False,False,True,False,True,True,False
+test,119,13,14,person,RACHELLE,1,True,True,False,True,True,False,True,False,False,False,False,True,False,True,True,False
+test,120,12,16,creative-work,Princess Lover OVA 1,0,True,False,True,False,False,False,False,True,True,False,False,True,True,False,False,False
+test,121,4,5,person,pope,9,True,True,False,False,False,True,True,False,False,False,False,True,False,True,False,True
+test,121,7,8,location,birmingham,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,122,5,7,person,Justin Bieber,16,True,True,False,False,False,True,True,False,False,False,False,True,False,True,False,True
+test,123,0,3,group,Lingerie football league,0,True,False,True,False,False,False,False,True,True,False,False,True,True,False,False,False
+test,125,0,3,creative-work,nightmare before christmas,0,True,False,True,False,False,False,False,True,True,False,False,True,False,True,True,False
+test,127,8,9,person,Trisha,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,127,10,11,location,Paris,1,True,True,False,True,True,False,True,False,False,False,False,True,False,True,False,True
+test,128,0,1,person,Pope,9,True,True,False,False,False,True,True,False,False,False,False,True,False,True,False,True
+test,129,0,2,group,JV soccer,1,True,True,False,True,True,False,True,False,False,False,False,True,False,True,True,False
+test,129,5,6,person,Benitez,1,True,True,False,True,True,False,True,False,False,False,False,True,False,True,True,False
+test,134,1,2,creative-work,Flikken,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,141,4,5,person,george,0,True,False,True,False,False,False,False,True,True,False,False,True,False,True,False,True
+test,141,6,7,person,carmen,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,143,10,11,location,Chicago,6,True,True,False,False,False,True,True,False,False,False,False,True,False,True,False,True
+test,144,5,6,group,HCA,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,145,0,2,person,Anja Rubik,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,146,2,3,person,Rousseff,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,146,4,6,person,Erenice War,0,True,False,True,False,False,False,False,True,False,True,True,False,True,False,False,False
+test,146,15,17,group,Civil House,0,True,False,True,False,False,False,False,True,True,False,False,True,True,False,False,False
+test,154,30,31,person,Colin,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,157,7,8,person,florence,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,158,0,1,person,Lohan,2,True,True,False,False,True,False,True,False,False,False,False,True,False,True,False,True
+test,158,10,11,person,LiLo,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,158,19,21,person,Lindsay Lohan,8,True,True,False,False,False,True,True,False,False,False,False,True,False,True,False,True
+test,169,1,2,group,Stanford,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,169,3,5,person,Robert Laughlin,0,True,False,True,False,False,False,False,True,True,False,False,True,True,False,False,False
+test,173,2,3,corporation,gucci,1,True,True,False,True,True,False,True,False,False,False,False,True,False,True,True,False
+test,175,4,7,location,North Phoenix ATA,0,True,False,True,False,False,False,False,True,True,False,False,True,True,False,False,False
+test,178,5,7,creative-work,General Hospital,0,True,False,True,False,False,False,False,True,False,True,False,True,False,True,True,False
+test,187,6,8,location,Milford Rd,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,187,9,11,location,Lindis Pass,0,True,False,True,False,False,False,False,True,True,False,False,True,True,False,False,False
+test,187,12,14,location,Arthurs Pass,0,True,False,True,False,False,False,False,True,True,False,False,True,True,False,False,False
+test,187,19,21,location,Desert Rd,0,True,False,True,False,False,False,False,True,False,True,False,True,False,True,True,False
+test,187,22,23,location,Lewis,0,True,False,True,False,False,False,False,True,True,False,False,True,False,True,True,False
+test,187,24,25,location,Rimutakas,0,True,False,True,False,False,False,False,True,False,True,True,False,True,False,False,False
+test,193,4,5,corporation,YouTube,11,True,True,False,False,False,True,True,False,False,False,False,True,False,True,False,True
+test,194,14,15,corporation,Facebook,12,True,True,False,False,False,True,True,False,False,False,False,True,False,True,False,True
+test,196,5,7,group,Crown College,0,True,False,True,False,False,False,False,True,True,False,False,True,True,False,False,False
+test,196,17,18,group,Eagles,2,True,True,False,False,True,False,True,False,False,False,False,True,False,True,False,True
+test,201,13,15,person,Denise Calaman,0,True,False,True,False,False,False,False,True,False,True,True,False,True,False,False,False
+test,202,24,26,location,Robinhoods bay,0,True,False,True,False,False,False,False,True,True,False,True,False,True,False,False,False
+test,202,27,28,location,Jasmin,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,204,3,4,location,UK,5,True,True,False,False,False,True,True,False,False,False,False,True,False,True,False,True
+test,210,7,8,person,Justin,7,True,True,False,False,False,True,True,False,False,False,False,True,False,True,False,True
+test,210,23,24,person,bieber,0,True,False,True,False,False,False,False,True,True,False,False,True,False,True,False,True
+test,211,5,8,location,61 Roadhouse BBQ,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,213,6,8,person,Larry Bird,0,True,False,True,False,False,False,False,True,True,False,False,True,False,True,True,False
+test,213,21,23,person,Joel Ward,0,True,False,True,False,False,False,False,True,True,False,False,True,True,False,False,False
+test,217,3,4,person,trey,0,True,False,True,False,False,False,False,True,True,False,False,True,False,True,True,False
+test,220,6,7,person,Lois,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,226,13,15,group,London Irish,0,True,False,True,False,False,False,False,True,True,False,False,True,False,True,True,False
+test,227,21,22,person,tom,0,True,False,True,False,False,False,False,True,True,False,False,True,False,True,True,False
+test,229,1,2,person,GaGa,1,True,True,False,True,True,False,True,False,False,False,False,True,False,True,False,True
+test,229,13,14,product,SB1070,0,True,False,True,False,False,False,False,True,False,True,True,False,False,True,True,False
+test,230,4,5,person,mariaelena,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,230,6,7,person,sarah,0,True,False,True,False,False,False,False,True,True,False,False,True,False,True,True,False
+test,230,9,10,person,brittany,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,230,16,18,group,WB WILDCATS,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,236,4,5,location,California,2,True,True,False,False,True,False,True,False,False,False,False,True,False,True,True,False
+test,236,11,13,person,Michael Kraus,0,True,False,True,False,False,False,False,True,True,False,False,True,True,False,False,False
+test,240,11,12,person,God,7,True,True,False,False,False,True,True,False,False,False,False,True,False,True,False,True
+test,241,3,4,corporation,YouTube,11,True,True,False,False,False,True,True,False,False,False,False,True,False,True,False,True
+test,241,6,8,creative-work,Family Guy,0,True,False,True,False,False,False,False,True,True,False,False,True,False,True,False,True
+test,244,12,13,person,God,7,True,True,False,False,False,True,True,False,False,False,False,True,False,True,False,True
+test,247,4,5,location,Manchester,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,247,12,13,location,Barbados,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,248,25,26,corporation,ufc,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,249,0,1,corporation,Engadget,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,249,2,4,corporation,Sky 3D,1,True,True,False,True,True,False,True,False,False,False,True,False,False,True,True,False
+test,249,5,7,person,Stephen Fry,1,True,True,False,True,True,False,True,False,False,False,False,True,False,True,True,False
+test,250,12,13,location,VT,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,250,28,29,corporation,gucci,1,True,True,False,True,True,False,True,False,False,False,False,True,False,True,True,False
+test,255,7,9,person,Rick Ross,0,True,False,True,False,False,False,False,True,True,False,False,True,True,False,False,False
+test,255,10,11,person,Drake,1,True,True,False,True,True,False,True,False,False,False,False,True,False,True,True,False
+test,259,7,8,location,Phil,1,True,True,False,True,True,False,True,False,False,False,False,True,False,True,True,False
+test,259,14,20,group,Society of Mining and Metallurgy Engineers,1,True,True,False,True,True,False,True,False,False,False,False,True,False,True,True,False
+test,263,0,1,product,Madden,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,266,8,9,person,Rob,0,True,False,True,False,False,False,False,True,True,False,False,True,False,True,True,False
+test,267,16,18,location,Middle East,1,True,True,False,True,True,False,True,False,False,False,False,True,False,True,True,False
+test,267,27,28,person,Yanni,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,268,0,2,group,Lucid Dementia,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,268,4,5,location,Austin,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,268,7,10,location,The Scoot Inn,0,True,False,True,False,False,False,False,True,True,False,False,True,True,False,False,False
+test,269,6,7,location,GLASGOW,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,271,12,13,location,bahamas,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,275,13,16,location,Glenveagh national park,0,True,False,True,False,False,False,False,True,True,False,True,False,True,False,False,False
+test,277,4,6,person,Ralph Lauren,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,277,7,11,person,Oscar de la Renta,0,True,False,True,False,False,False,False,True,True,False,False,True,True,False,False,False
+test,277,12,14,person,Gwen Stefani,2,True,True,False,False,True,False,True,False,False,False,False,True,False,True,True,False
+test,277,18,20,person,-Coco Chanel,0,True,False,True,False,False,False,False,True,False,True,True,False,True,False,False,False
+test,280,3,4,person,Mariano,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,280,17,18,product,macdonalds,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,282,13,14,person,Paco,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,283,4,5,location,India,3,True,True,False,False,False,True,True,False,False,False,False,True,False,True,False,True
+test,287,2,4,group,Baka Boyz,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,287,6,8,person,DJ Elements,0,True,False,True,False,False,False,False,True,True,False,False,True,True,False,False,False
+test,289,4,5,location,Sydney,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,290,14,16,person,Scooter Braun,2,True,True,False,False,True,False,True,False,False,False,False,True,False,True,True,False
+test,294,9,10,corporation,target,0,True,False,True,False,False,False,False,True,False,True,False,True,False,True,True,False
+test,299,3,4,person,Ellen,1,True,True,False,True,True,False,True,False,False,False,False,True,False,True,True,False
+test,299,8,9,person,Portia,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,299,16,17,corporation,Twitter,31,True,True,False,False,False,True,True,False,False,False,False,True,False,True,False,True
+test,313,10,11,location,Cahill,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,319,4,5,location,Tdot,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,319,19,21,person,EVA MENDES,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,320,6,7,person,Sam,1,True,True,False,True,True,False,True,False,False,False,False,True,False,True,True,False
+test,320,15,16,group,Real,0,True,False,True,False,False,False,False,True,True,False,False,True,False,True,False,True
+test,323,5,6,corporation,Twitter,31,True,True,False,False,False,True,True,False,False,False,False,True,False,True,False,True
+test,323,11,12,person,Mike,2,True,True,False,False,True,False,True,False,False,False,False,True,False,True,False,True
+test,324,0,1,person,Dylan,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,326,12,15,location,OFF the GRID,0,True,False,True,False,False,False,False,True,True,False,False,True,True,False,False,False
+test,326,15,17,location,Fort Mason,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,327,11,12,corporation,twitpic,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,333,0,1,corporation,Chevron,0,True,False,True,False,False,False,False,True,False,True,False,True,False,True,True,False
+test,334,0,1,person,ellwood,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,334,10,13,creative-work,strokes of genius,0,True,False,True,False,False,False,False,True,True,False,False,True,True,False,False,False
+test,334,15,17,person,john wertheim,0,True,False,True,False,False,False,False,True,True,False,True,False,True,False,False,False
+test,334,20,21,location,barksdale,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,342,0,4,creative-work,On My Own Time,0,True,False,True,False,False,False,False,True,True,False,False,True,False,True,False,True
+test,342,5,8,group,Gym Class Heroes,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,347,4,5,location,kilkenny,1,True,True,False,True,True,False,True,False,False,False,False,True,False,True,True,False
+test,348,4,6,location,Elliot Miner,0,True,False,True,False,False,False,False,True,False,True,False,True,False,True,True,False
+test,351,28,29,location,NYC,2,True,True,False,False,True,False,True,False,False,False,False,True,False,True,False,True
+test,361,9,11,person,Christine O'Donnell,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,366,3,6,location,Costa do Sauipe,0,True,False,True,False,False,False,False,True,True,False,False,True,True,False,False,False
+test,371,7,8,location,Aragon,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,371,9,10,location,Spain,1,True,True,False,True,True,False,True,False,False,False,False,True,False,True,True,False
+test,371,14,16,corporation,Marlboro Ducati,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,371,17,19,person,Casey Stoner,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,373,1,2,location,Lancashire,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,373,3,4,person,Powell,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,373,7,8,location,Lancashire,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,373,10,12,location,West Indies,0,True,False,True,False,False,False,False,True,True,False,False,True,True,False,False,False
+test,373,14,16,person,Daren Powell,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,374,0,2,person,Prophet Muhammad,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,374,7,8,person,Allah,3,True,True,False,False,False,True,True,False,False,False,False,True,False,True,False,True
+test,377,5,8,group,kings of leon,1,True,True,False,True,True,False,True,False,False,False,False,True,False,True,True,False
+test,380,10,12,location,CALABASH LOUNGE,0,True,False,True,False,False,False,False,True,True,False,False,True,True,False,False,False
+test,383,11,12,creative-work,Sabrina,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,384,0,1,group,CampaignMonitor,0,True,False,True,False,False,False,False,True,False,True,True,False,True,False,False,False
+test,385,9,10,location,MONTCLAIR,1,True,True,False,True,True,False,True,False,False,False,False,True,False,True,True,False
+test,385,10,11,location,N.J.,1,True,True,False,True,True,False,True,False,False,False,False,True,False,True,True,False
+test,386,3,6,creative-work,Friday Night Lights,1,True,True,False,True,True,False,True,False,False,False,False,True,False,True,True,False
+test,386,13,16,location,Dillion High School,0,True,False,True,False,False,False,False,True,True,False,False,True,True,False,False,False
+test,387,4,7,location,the funny bone,0,True,False,True,False,False,False,False,True,True,False,False,True,False,True,True,False
+test,390,17,18,corporation,msn,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,391,3,4,person,JC,0,True,False,True,False,False,False,False,True,False,True,False,True,False,True,True,False
+test,393,0,2,person,Adam Beyer,0,True,False,True,False,False,False,False,True,True,False,False,True,True,False,False,False
+test,395,1,2,person,pope,9,True,True,False,False,False,True,True,False,False,False,False,True,False,True,False,True
+test,402,6,7,person,Bush,1,True,True,False,True,True,False,True,False,False,False,False,True,False,True,True,False
+test,402,13,14,group,Treasury,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,402,19,20,group,Treasury,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,402,24,25,person,Obama,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,403,7,9,group,green day,1,True,True,False,True,True,False,True,False,False,False,False,True,False,True,False,True
+test,405,4,6,person,Justin Bieber,16,True,True,False,False,False,True,True,False,False,False,False,True,False,True,False,True
+test,410,8,10,group,Jonas Bros,0,True,False,True,False,False,False,False,True,True,False,False,True,False,True,True,False
+test,411,0,1,corporation,Starstruck,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,419,20,21,location,Scotland,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,420,3,5,person,JeA Unnie,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,423,3,4,product,Gnocchi,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,423,5,7,product,Italian Sausage,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,423,8,10,product,Swiss Chard,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,423,12,13,product,Tomatoes,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,424,11,12,location,Clemson,2,True,True,False,False,True,False,True,False,False,False,False,True,False,True,True,False
+test,424,16,17,location,Auburn,3,True,True,False,False,False,True,True,False,False,False,False,True,False,True,False,True
+test,425,7,8,location,Greenville,1,True,True,False,True,True,False,True,False,False,False,False,True,False,True,True,False
+test,425,9,10,location,OH,0,True,False,True,False,False,False,False,True,True,False,False,True,False,True,False,True
+test,428,3,5,person,Lindsay Lohan,8,True,True,False,False,False,True,True,False,False,False,False,True,False,True,False,True
+test,428,23,24,corporation,TMZ,1,True,True,False,True,True,False,True,False,False,False,False,True,False,True,True,False
+test,432,5,7,location,Fight Club,0,True,False,True,False,False,False,False,True,True,False,False,True,False,True,True,False
+test,432,8,9,location,Chicago,6,True,True,False,False,False,True,True,False,False,False,False,True,False,True,False,True
+test,432,10,11,product,Pringles,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,437,13,15,person,Boris Kodjoe,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,437,19,20,location,NYC,2,True,True,False,False,True,False,True,False,False,False,False,True,False,True,False,True
+test,440,1,2,group,Dems,1,True,True,False,True,True,False,True,False,False,False,False,True,False,True,True,False
+test,440,11,12,group,GOP,1,True,True,False,True,True,False,True,False,False,False,False,True,False,True,True,False
+test,440,15,16,corporation,AP,0,True,False,True,False,False,False,False,True,False,True,False,True,False,True,False,True
+test,440,18,19,corporation,Yahoo,2,True,True,False,False,True,False,True,False,False,False,False,True,False,True,True,False
+test,441,3,4,corporation,Facebook,12,True,True,False,False,False,True,True,False,False,False,False,True,False,True,False,True
+test,445,2,3,location,Verona,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,445,10,11,location,Paris,1,True,True,False,True,True,False,True,False,False,False,False,True,False,True,False,True
+test,447,9,10,person,madison,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,448,21,23,person,Jesus Christ,1,True,True,False,True,True,False,True,False,False,False,False,True,False,True,True,False
+test,452,4,5,product,windows,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,452,8,9,product,office,0,True,False,True,False,False,False,False,True,False,True,False,True,False,True,False,True
+test,453,9,14,location,Long Island Mac Arthur Airport,0,True,False,True,False,False,False,False,True,True,False,False,True,True,False,False,False
+test,453,15,16,location,NY,2,True,True,False,False,True,False,True,False,False,False,False,True,False,True,False,True
+test,456,8,9,corporation,Microsoft,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,458,8,9,location,Japan,1,True,True,False,True,True,False,True,False,False,False,False,True,False,True,True,False
+test,459,4,6,product,Flip MinoHD,0,True,False,True,False,False,False,False,True,False,True,True,False,True,False,False,False
+test,459,17,19,product,Flip MinoHD,0,True,False,True,False,False,False,False,True,False,True,True,False,True,False,False,False
+test,461,7,9,location,Loveless Cafe,0,True,False,True,False,False,False,False,True,True,False,False,True,True,False,False,False
+test,464,3,4,person,KELE,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,464,5,12,group,"DOES IT OFFEND YOU , YEAH ?",0,True,False,True,False,False,False,False,True,True,False,False,True,True,False,False,False
+test,464,15,17,location,Music Box,0,True,False,True,False,False,False,False,True,True,False,False,True,False,True,False,True
+test,464,23,25,location,Dim Mak,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,466,3,9,product,Air Jordan 11 Retro Low GS,0,True,False,True,False,False,False,False,True,True,False,False,True,True,False,False,False
+test,467,10,13,location,University of Findlay,0,True,False,True,False,False,False,False,True,True,False,False,True,True,False,False,False
+test,473,16,21,location,Sta . Ana Municipal Grounds,0,True,False,True,False,False,False,False,True,True,False,False,True,True,False,False,False
+test,473,22,23,location,#Cagayan,0,True,False,True,False,False,False,False,True,False,True,True,False,True,False,False,False
+test,475,18,19,creative-work,League,0,True,False,True,False,False,False,False,True,True,False,False,True,False,True,False,True
+test,478,0,2,corporation,Prana Recovery,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,481,8,9,corporation,snapchat,1,True,True,False,True,True,False,True,False,False,False,False,True,False,True,True,False
+test,485,3,10,product,XPS M1330 PC Linux Coding wireless #laptop,0,True,False,True,False,False,False,False,True,True,False,True,False,True,False,False,False
+test,486,0,3,creative-work,Citizens of Earth,0,True,False,True,False,False,False,False,True,True,False,False,True,False,True,True,False
+test,486,19,21,person,Richard Hawk,0,True,False,True,False,False,False,False,True,True,False,False,True,False,True,True,False
+test,487,3,6,person,ODELL BECKHAM JR,0,True,False,True,False,False,False,False,True,True,False,False,True,True,False,False,False
+test,493,5,6,person,Eddie,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,493,7,8,person,Barry,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,493,25,27,person,The Flash,0,True,False,True,False,False,False,False,True,True,False,False,True,False,True,True,False
+test,494,0,1,group,#Steelers,0,True,False,True,False,False,False,False,True,False,True,True,False,True,False,False,False
+test,502,3,5,person,Hassan Whiteside,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,502,18,19,corporation,NBA,0,True,False,True,False,False,False,True,False,True,False,False,True,False,True,True,False
+test,504,11,17,location,East Slopes of the Washington Cascades-WA,0,True,False,True,False,False,False,False,True,True,False,True,False,True,False,False,False
+test,507,0,1,corporation,NASCAR,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,508,24,27,person,Thomas A Edison,0,True,False,True,False,False,False,False,True,True,False,False,True,True,False,False,False
+test,509,15,16,corporation,Twitter,31,True,True,False,False,False,True,True,False,False,False,False,True,False,True,False,True
+test,510,13,14,location,oswego,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,512,9,10,product,PS4,0,True,False,True,False,False,False,False,True,False,True,True,False,True,False,False,False
+test,515,1,3,product,Xbox one,0,True,False,True,False,False,False,False,True,True,False,False,True,False,True,False,True
+test,516,4,6,person,DEMI LOVATO,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,516,9,10,location,Manila,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,517,28,30,person,Steven Alejandro,0,True,False,True,False,False,False,False,True,True,False,False,True,True,False,False,False
+test,519,17,18,product,#Nexus6,0,True,False,True,False,False,False,False,True,False,True,True,False,True,False,False,False
+test,521,9,10,person,luke,0,True,False,True,False,False,False,False,True,False,True,False,True,False,True,True,False
+test,522,4,5,person,Lolita,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,523,9,12,product,Guild Guitars D55,0,True,False,True,False,False,False,False,True,False,True,True,False,True,False,False,False
+test,524,7,12,creative-work,Saturday Night Live in Beantown,0,True,False,True,False,False,False,False,True,True,False,False,True,True,False,False,False
+test,528,2,4,person,Richard Smith,0,True,False,True,False,False,False,False,True,True,False,False,True,False,True,True,False
+test,528,10,11,group,Terps-Illini,0,True,False,True,False,False,False,False,True,False,True,True,False,True,False,False,False
+test,529,0,1,person,Rihanna,1,True,True,False,True,True,False,True,False,False,False,False,True,False,True,True,False
+test,530,23,24,person,Ashley,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,537,2,4,creative-work,KathNiel Lovestory,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,537,5,6,corporation,MMK,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,542,8,9,group,Cowboys,2,True,True,False,False,True,False,True,False,False,False,False,True,False,True,True,False
+test,542,11,12,group,Eagles,2,True,True,False,False,True,False,True,False,False,False,False,True,False,True,False,True
+test,543,3,10,person,"Willie Mae "" Big Mama "" Thornton",0,True,False,True,False,False,False,False,True,True,False,False,True,True,False,False,False
+test,545,6,7,person,Johnny,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,550,0,2,person,Goran Dragic,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,552,8,9,person,Walton,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,552,12,13,person,Hughes,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,552,14,15,person,Rea,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,552,16,17,person,Chicksen,0,True,False,True,False,False,False,False,True,False,True,True,False,True,False,False,False
+test,552,18,19,person,Colunga,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,552,20,21,person,March,0,True,False,True,False,False,False,False,True,False,True,False,True,False,True,False,True
+test,552,22,23,person,Mackail-Smith,0,True,False,True,False,False,False,False,True,False,True,True,False,True,False,False,False
+test,555,2,8,product,Nicki Minaj Eau de Parfum Spray,0,True,False,True,False,False,False,False,True,True,False,False,True,True,False,False,False
+test,559,13,14,person,Apollo,0,True,False,True,False,False,False,False,True,True,False,False,True,False,True,True,False
+test,565,0,1,group,Arsenal,1,True,True,False,True,True,False,True,False,False,False,False,True,False,True,True,False
+test,565,4,6,group,West Ham,0,True,False,True,False,False,False,False,True,True,False,False,True,True,False,False,False
+test,568,20,21,group,REDS,1,True,True,False,True,True,False,True,False,False,False,False,True,False,True,True,False
+test,570,8,10,group,Real Madrid,0,True,False,True,False,False,False,False,True,True,False,False,True,True,False,False,False
+test,570,11,12,group,Sevilla,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,571,17,20,location,"St , Louis",0,True,False,True,False,False,False,False,True,True,False,False,True,False,True,True,False
+test,571,21,22,location,Missouri,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,572,3,4,person,Hatake,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,575,3,4,corporation,Huawei,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,575,12,14,product,Ascend GX1,0,True,False,True,False,False,False,False,True,False,True,True,False,True,False,False,False
+test,575,16,17,location,China,1,True,True,False,True,True,False,True,False,False,False,False,True,False,True,True,False
+test,577,0,2,person,David Mark,0,True,False,True,False,False,False,False,True,True,False,False,True,False,True,True,False
+test,577,5,6,person,Buhari,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,577,14,16,person,David Mark,0,True,False,True,False,False,False,False,True,True,False,False,True,False,True,True,False
+test,580,10,11,person,Jonghyun,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,580,12,13,creative-work,Iron,0,True,False,True,False,False,False,False,True,True,False,False,True,False,True,True,False
+test,584,24,25,group,Colts,1,True,True,False,True,True,False,True,False,False,False,False,True,False,True,True,False
+test,585,6,8,person,Margaret Atwood,0,True,False,True,False,False,False,False,True,True,False,False,True,True,False,False,False
+test,588,2,9,product,"Jaket Korea BARCA "" RIDE "" sd",0,True,False,True,False,False,False,False,True,True,False,False,True,False,True,True,False
+test,589,2,4,location,Costa Mesa,0,True,False,True,False,False,False,False,True,True,False,False,True,False,True,True,False
+test,590,7,8,product,Capri-sun,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,591,7,8,person,God,7,True,True,False,False,False,True,True,False,False,False,False,True,False,True,False,True
+test,594,2,5,location,New York City,0,True,False,True,False,False,False,False,True,True,False,False,True,False,True,False,True
+test,594,18,19,location,Montreal,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,604,5,7,person,Criminal Manne,0,True,False,True,False,False,False,False,True,True,False,False,True,True,False,False,False
+test,614,2,4,person,Michael Owen,0,True,False,True,False,False,False,False,True,True,False,False,True,True,False,False,False
+test,614,22,23,group,LFC,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,614,24,25,group,MUFC,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,616,3,4,person,Manu,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,616,11,13,corporation,The Sun,1,True,True,False,True,True,False,True,False,False,False,False,True,False,True,False,True
+test,617,4,6,location,New York,3,True,True,False,False,False,True,True,False,False,False,False,True,False,True,False,True
+test,626,0,1,person,Obama,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,626,5,9,location,U . S .,0,True,False,True,False,False,False,False,True,True,False,False,True,False,True,False,True
+test,626,9,10,location,-Cuba,0,True,False,True,False,False,False,False,True,False,True,True,False,True,False,False,False
+test,626,22,23,location,U.S.,0,True,False,True,False,False,False,False,True,True,False,False,True,False,True,True,False
+test,628,2,3,location,Sweden,1,True,True,False,True,True,False,True,False,False,False,False,True,False,True,True,False
+test,632,0,2,creative-work,Joyeux Noel,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,633,5,6,corporation,Caesars,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,633,7,9,person,Gary Loveman,0,True,False,True,False,False,False,False,True,False,True,True,False,True,False,False,False
+test,633,17,19,person,Mark Frissora,0,True,False,True,False,False,False,False,True,True,False,True,False,True,False,False,False
+test,636,9,11,person,jackie chan,0,True,False,True,False,False,False,False,True,True,False,False,True,True,False,False,False
+test,636,12,14,creative-work,dragon blade,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,639,3,5,person,Lady Gaga,3,True,True,False,False,False,True,True,False,False,False,False,True,False,True,False,True
+test,639,6,8,group,The Muppets,0,True,False,True,False,False,False,False,True,True,False,False,True,True,False,False,False
+test,640,12,13,person,Sue,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,641,0,2,person,Triple H,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,641,4,5,corporation,Twitter,31,True,True,False,False,False,True,True,False,False,False,False,True,False,True,False,True
+test,641,11,12,corporation,WWE,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,643,6,10,creative-work,Mockingjay : Part 1,0,True,False,True,False,False,False,False,True,True,False,False,True,True,False,False,False
+test,648,5,7,location,Rumba Cafe,0,True,False,True,False,False,False,False,True,True,False,False,True,True,False,False,False
+test,649,2,3,person,Jeremiah,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,649,20,21,person,God,7,True,True,False,False,False,True,True,False,False,False,False,True,False,True,False,True
+test,651,6,7,person,sam,1,True,True,False,True,True,False,True,False,False,False,False,True,False,True,True,False
+test,653,4,5,location,Chicago,6,True,True,False,False,False,True,True,False,False,False,False,True,False,True,False,True
+test,654,3,4,person,Obama,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,654,11,12,person,Romney,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,654,13,14,person,Obama,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,659,2,5,product,parasut Inter black-blue,0,True,False,True,False,False,False,False,True,False,True,True,False,True,False,False,False
+test,660,3,4,corporation,Twitter,31,True,True,False,False,False,True,True,False,False,False,False,True,False,True,False,True
+test,668,3,5,person,Kiran Bedi,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,669,0,1,location,NY,2,True,True,False,False,True,False,True,False,False,False,False,True,False,True,False,True
+test,669,2,4,person,Michael Grimm,0,True,False,True,False,False,False,False,True,True,False,False,True,True,False,False,False
+test,671,2,4,person,President Jonathan,0,True,False,True,False,False,False,False,True,True,False,False,True,True,False,False,False
+test,671,5,8,person,Olu of Warri,0,True,False,True,False,False,False,False,True,True,False,False,True,True,False,False,False
+test,671,10,12,person,Ayo Oritsejafor,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False
+test,671,14,16,person,Goodluck Jonathan,0,True,False,True,False,False,False,False,True,False,True,False,True,True,False,False,False

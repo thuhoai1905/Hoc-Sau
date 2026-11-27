@@ -1,0 +1,39 @@
+{
+  "case_sensitive": false,
+  "ks": [
+    1,
+    2
+  ],
+  "emb_vocab": "C:\\Users\\ADMIN\\Downloads\\ner_q1\\ner_q1\\embeddings\\glove.twitter.27B.100d.wnut.txt",
+  "groups": [
+    "all",
+    "seen",
+    "unseen",
+    "rare_k1",
+    "rare_k2",
+    "frequent",
+    "unseen_partial",
+    "unseen_novel",
+    "seen_anytype",
+    "unseen_anytype",
+    "oov_emb",
+    "iv_emb",
+    "oov_train",
+    "iv_train",
+    "rarew_1to2",
+    "freqw_3plus"
+  ],
+  "definitions": {
+    "seen": "chuỗi entity (cùng loại) đã xuất hiện trong train",
+    "unseen": "chưa xuất hiện trong train với cùng loại",
+    "rare_kK": "xuất hiện trong train từ 1 đến K lần (cùng loại)",
+    "frequent": "xuất hiện trong train nhiều hơn max(K) lần",
+    "unseen_partial": "unseen nhưng có ít nhất một token từng nằm trong entity train",
+    "unseen_novel": "unseen và không token nào từng nằm trong entity train",
+    "seen_anytype / unseen_anytype": "như seen/unseen nhưng bỏ qua loại entity",
+    "oov_emb / iv_emb": "entity có ít nhất một token không có trong bảng word embedding (sau chuẩn hóa tra cứu)",
+    "oov_train / iv_train": "entity có ít nhất một token không có trong từ vựng train",
+    "rarew_1to2": "mọi token đã thấy trong train, nhưng token hiếm nhất chỉ xuất hiện 1-2 lần",
+    "freqw_3plus": "mọi token của entity đều xuất hiện >= 3 lần trong train"
+  }
+}

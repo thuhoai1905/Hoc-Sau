@@ -1,0 +1,142 @@
+{
+  "variant": "roberta",
+  "hf_name": "roberta-base",
+  "kind": "subword",
+  "seed": 2,
+  "best_epoch": 4,
+  "n_params": 124655629,
+  "truncated_words": {
+    "dev": 0,
+    "test": 0
+  },
+  "train_time_s": 379.5,
+  "config": {
+    "model": "roberta",
+    "kind": null,
+    "name": null,
+    "seed": 2,
+    "lr": 3e-05,
+    "epochs": 10,
+    "patience": 3,
+    "batch": 16,
+    "grad_accum": 1,
+    "max_len": 256,
+    "warmup": 0.1,
+    "weight_decay": 0.01,
+    "amp": "bf16",
+    "max_train": 0,
+    "max_eval": 0,
+    "device": "auto",
+    "out": null
+  },
+  "dev": {
+    "precision": 0.7379209370424598,
+    "recall": 0.6028708133971292,
+    "f1": 0.663594470046083,
+    "tp": 504,
+    "n_pred": 683,
+    "n_gold": 836,
+    "surface_precision": 0.7290969899665551,
+    "surface_recall": 0.5836680053547524,
+    "surface_f1": 0.6483271375464683,
+    "per_type": {
+      "corporation": {
+        "precision": 0.5714285714285714,
+        "recall": 0.47058823529411764,
+        "f1": 0.5161290322580646,
+        "n_gold": 34,
+        "n_pred": 28
+      },
+      "creative-work": {
+        "precision": 0.5384615384615384,
+        "recall": 0.26666666666666666,
+        "f1": 0.35668789808917195,
+        "n_gold": 105,
+        "n_pred": 52
+      },
+      "group": {
+        "precision": 0.44,
+        "recall": 0.28205128205128205,
+        "f1": 0.34375,
+        "n_gold": 39,
+        "n_pred": 25
+      },
+      "location": {
+        "precision": 0.7538461538461538,
+        "recall": 0.6621621621621622,
+        "f1": 0.7050359712230215,
+        "n_gold": 74,
+        "n_pred": 65
+      },
+      "person": {
+        "precision": 0.823394495412844,
+        "recall": 0.7638297872340426,
+        "f1": 0.792494481236203,
+        "n_gold": 470,
+        "n_pred": 436
+      },
+      "product": {
+        "precision": 0.5324675324675324,
+        "recall": 0.35964912280701755,
+        "f1": 0.4293193717277487,
+        "n_gold": 114,
+        "n_pred": 77
+      }
+    }
+  },
+  "test": {
+    "precision": 0.6505441354292624,
+    "recall": 0.4986098239110287,
+    "f1": 0.5645330535152151,
+    "tp": 538,
+    "n_pred": 827,
+    "n_gold": 1079,
+    "surface_precision": 0.6463932107496464,
+    "surface_recall": 0.47853403141361256,
+    "surface_f1": 0.5499398315282792,
+    "per_type": {
+      "corporation": {
+        "precision": 0.5161290322580645,
+        "recall": 0.48484848484848486,
+        "f1": 0.5,
+        "n_gold": 66,
+        "n_pred": 62
+      },
+      "creative-work": {
+        "precision": 0.59375,
+        "recall": 0.2676056338028169,
+        "f1": 0.36893203883495146,
+        "n_gold": 142,
+        "n_pred": 64
+      },
+      "group": {
+        "precision": 0.5454545454545454,
+        "recall": 0.2909090909090909,
+        "f1": 0.3794466403162055,
+        "n_gold": 165,
+        "n_pred": 88
+      },
+      "location": {
+        "precision": 0.6052631578947368,
+        "recall": 0.6133333333333333,
+        "f1": 0.609271523178808,
+        "n_gold": 150,
+        "n_pred": 152
+      },
+      "person": {
+        "precision": 0.7789203084832905,
+        "recall": 0.7062937062937062,
+        "f1": 0.7408312958435208,
+        "n_gold": 429,
+        "n_pred": 389
+      },
+      "product": {
+        "precision": 0.3472222222222222,
+        "recall": 0.1968503937007874,
+        "f1": 0.2512562814070352,
+        "n_gold": 127,
+        "n_pred": 72
+      }
+    }
+  }
+}

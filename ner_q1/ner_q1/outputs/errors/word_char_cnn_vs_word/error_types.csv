@@ -1,0 +1,17 @@
+system,group,n,correct,wrong_type,boundary,missed
+word_char_cnn,all,1079,336.0,101.0,108.0,534.0
+word_char_cnn,unseen_novel,781,230.0,77.0,54.0,420.0
+word_char_cnn,unseen_partial,278,89.0,24.0,54.0,111.0
+word_char_cnn,oov_train,861,273.0,85.0,84.0,419.0
+word_char_cnn,iv_train,218,63.0,16.0,24.0,115.0
+word_char_cnn,oov_emb,257,23.0,13.0,12.0,209.0
+word_char_cnn,iv_emb,822,313.0,88.0,96.0,325.0
+word_char_cnn,spurious_total,97,,,,
+word,all,1079,258.0,52.0,79.0,690.0
+word,unseen_novel,781,176.0,39.0,35.0,531.0
+word,unseen_partial,278,66.0,13.0,44.0,155.0
+word,oov_train,861,203.0,41.0,63.0,554.0
+word,iv_train,218,55.0,11.0,16.0,136.0
+word,oov_emb,257,12.0,3.0,6.0,236.0
+word,iv_emb,822,246.0,49.0,73.0,454.0
+word,spurious_total,78,,,,

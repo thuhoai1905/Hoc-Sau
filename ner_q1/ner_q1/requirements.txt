@@ -1,0 +1,11 @@
+# Trên laptop (CPU): cài bản CPU của PyTorch trước:  pip install torch
+# rồi:                                                pip install -r requirements.txt
+torch>=2.0
+numpy
+pandas
+scipy
+matplotlib
+tabulate
+
+# Chỉ cần cho nhánh Transformer (chạy trên Kaggle/Colab, xem KAGGLE.md):
+#   pip install "transformers>=4.40" emoji

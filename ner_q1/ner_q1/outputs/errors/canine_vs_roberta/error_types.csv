@@ -1,0 +1,17 @@
+system,group,n,correct,wrong_type,boundary,missed
+canine,all,1079,344.0,133.0,119.0,483.0
+canine,unseen_novel,781,238.0,110.0,50.0,383.0
+canine,unseen_partial,278,92.0,22.0,69.0,95.0
+canine,oov_train,861,272.0,110.0,97.0,382.0
+canine,iv_train,218,72.0,23.0,22.0,101.0
+canine,oov_emb,257,53.0,34.0,17.0,153.0
+canine,iv_emb,822,291.0,99.0,102.0,330.0
+canine,spurious_total,127,,,,
+roberta,all,1079,529.0,76.0,78.0,396.0
+roberta,unseen_novel,781,384.0,62.0,32.0,303.0
+roberta,unseen_partial,278,131.0,12.0,46.0,89.0
+roberta,oov_train,861,418.0,65.0,68.0,310.0
+roberta,iv_train,218,111.0,11.0,10.0,86.0
+roberta,oov_emb,257,92.0,10.0,15.0,140.0
+roberta,iv_emb,822,437.0,66.0,63.0,256.0
+roberta,spurious_total,88,,,,

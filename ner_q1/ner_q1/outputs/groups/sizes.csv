@@ -1,0 +1,17 @@
+group,dev,test
+all,836,1079
+seen,26,20
+unseen,810,1059
+rare_k1,14,14
+rare_k2,20,18
+frequent,6,2
+unseen_partial,253,278
+unseen_novel,557,781
+seen_anytype,31,24
+unseen_anytype,805,1055
+oov_emb,111,257
+iv_emb,725,822
+oov_train,615,861
+iv_train,221,218
+rarew_1to2,146,154
+freqw_3plus,75,64

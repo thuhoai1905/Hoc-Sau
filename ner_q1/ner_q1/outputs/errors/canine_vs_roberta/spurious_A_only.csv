@@ -1,0 +1,114 @@
+sent_id,text,pred_type,all_lower,all_upper,title_case,hashtag,mention,has_digit,non_ascii,elongation,multi_token,has_oov_emb_token,sentence
+5,Defence,group,False,False,True,False,False,False,False,False,False,False,"& gt ; * Arrangements are in place to carry the mortal remains of the martyrs to their native places immediately after weather becomes clear , Defence Spokesman Colonel Rajesh Kalia said ."
+9,Defence,group,False,False,True,False,False,False,False,False,False,False,"“ Arrangements are in place to carry the mortal remains of the martyrs to their native places immediately after weather becomes clear , ” Defence Spokesman Colonel Rajesh Kalia said ."
+9,Colonel,person,False,False,True,False,False,False,False,False,False,False,"“ Arrangements are in place to carry the mortal remains of the martyrs to their native places immediately after weather becomes clear , ” Defence Spokesman Colonel Rajesh Kalia said ."
+45,Daily Edge,creative-work,False,False,True,False,False,False,False,False,True,False,"It ' s been a hit out in the world since Fragrant posted it here , Daily Edge Sid a piece too even - https://www.reddit.com/r/ireland/comments/5m6bs8/kerrygolds_african_tv_ads_are_a_little_bit_uhh/"
+47,MetaCanadian,group,False,False,True,False,False,False,False,False,False,True,"Biased , but I think the best part of this is that a MetaCanadian has the top comment ."
+75,Redditor,group,False,False,True,False,False,False,False,False,False,False,Here ' s a link to a Redditor ' s experience in Calgary :
+79,Marengo,person,False,False,True,False,False,False,False,False,False,False,* * submission title * * : Battle underway for return of Napoleon ' s horse Marengo to Ireland
+139,Irish,person,False,False,True,False,False,False,False,False,False,False,It is well-known that Snickers bewilder and [ delight ] ( https://np.reddit.com/r/ireland/comments/3dpuxy/visiting_your_beautiful_country_this_weekend_want/ ) the Irish .
+164,Muslim,location,False,False,True,False,False,False,False,False,False,False,Most women in Muslim countries are [ happy with their situation ] ( https://www.reddit.com/r/worldnews/comments/54khw0/saudi_women_file_petition_to_end_male/d82ygzg/ ) .
+187,dick,person,True,False,False,False,False,False,False,False,False,False,"Lol , this is the dick whose parents left him a house"
+190,Shiba Inu,creative-work,False,False,True,False,False,False,False,False,True,False,Is it the Shiba Inu extensively described in the top post right now ?
+215,British,group,False,False,True,False,False,False,False,False,False,False,* * submission title * * : British man dies working on Qatar 2022 World Cup stadium
+221,Aah,person,False,False,True,False,False,False,False,False,False,False,"[ Aah , the old Reddit deatharoo ] ( https://www.reddit.com/r/newzealand/comments/5m9mam/kia_ora_rbrasil_cultural_exchange_with_rbrasil/dc3dgin/?context=3 )"
+224,Nope,person,False,False,True,False,False,False,False,False,False,False,"Searching . . . searching . . . Nope , not an argument in sight ."
+232,News,location,False,False,True,False,False,False,False,False,False,False,They are having a field day over in News .
+242,Mo-bot,person,False,False,True,False,False,False,False,False,False,False,"Hi there / u / Mo-bot , the actual AMA [ can be found here ] ( https://www.reddit.com/r/newzealand/comments/5q10gc/ask_me_anything_act_leader_david_seymour/ ) ."
+245,wayback,corporation,True,False,False,False,False,False,False,False,False,False,I was just looking at the wayback machine on / r / politics : here ' s the front page for September on / r / politics :
+257,Source,corporation,False,False,True,False,False,False,False,False,False,False,Here you go [ Source ] ( https://www.reddit.com/r/news/comments/5m863w/hate_crime_charges_filed_against_4_in_torture_of/dc1n6t7/ )
+301,goddammit,product,True,False,False,False,False,False,False,False,False,False,"& gt ; It ' s the body of a 2 time Super Bowl MVP , goddammit ."
+320,lucastars,group,True,False,False,False,False,False,False,False,False,True,"Despite being a politically motivated hate crime this was removed by / u / lucastars because of "" Off Topic . """
+326,Electric field,creative-work,False,False,False,False,False,False,False,False,True,False,"This is wrong , Electric field is nonconservative when magnetic field is changing and you cannot apply Kirchhoff ' s law then ."
+335,Universal Basic,creative-work,False,False,True,False,False,False,False,False,True,False,"@ SmedleyDSlap , that sounds suspiciously similar to Universal Basic Income , but not as good ."
+346,Gallifreyan,person,False,False,True,False,True,False,False,False,False,False,@ Gallifreyan Give the people what they want .
+410,wifi,corporation,True,False,False,False,False,False,False,False,False,False,I ' m uncomfortable with this kind of question . It ' s asking for direct help in cracking someone ' s wifi network .
+440,President,group,False,False,True,False,False,False,False,False,False,False,How does the President of the United States get a budget authorised ?
+446,*,group,False,False,True,False,False,False,False,False,False,False,"All right , seems we will remain with different opinions on this , as to me , TOS * Metamorphosis * appears to be the one-off episode ."
+448,kid,person,True,False,False,False,False,False,False,False,False,False,Animated movie about kid who lost his parents in a car accident with a deer ( got reunited via time travel )
+453,Sci-,corporation,False,False,True,False,False,False,False,False,False,True,"Which Sci- Fi work introduced the idea of "" Touchscreen used by fingers "" ?"
+455,Dirac Hamiltonian,group,False,False,True,False,False,False,False,False,True,True,Commutation Relation between the Dirac Hamiltonian and Helicity operator
+462,kindergarden,creative-work,True,False,False,False,False,False,False,False,False,False,Ghost from their kindergarden will follow them in their dreams
+463,Sci- Fi,corporation,False,False,True,False,False,False,False,False,True,True,"Do we know the timeline on the Sci- Fi names in the question ? I would guess that early ones were doctors , and later ones could have just as easily been inspired by the early ones as by the actual doctor ."
+481,Spooky,person,False,False,True,False,False,False,False,False,False,False,Spooky behaviour with Authy
+504,Fermi,corporation,False,False,True,False,False,False,False,False,False,False,Standardized Data Formats for specifying bandstructure and Fermi surfaces
+540,President,person,False,False,True,False,False,False,False,False,False,False,What ' s the most accurate account of the current President ' s monetary debts ?
+551,Borking,group,False,False,True,False,False,False,False,False,False,True,"You do know what Borking means , right ?"
+559,President,group,False,False,True,False,False,False,False,False,False,False,Could a President withdraw nominated Supreme Court judge before confirmation by the senate ?
+599,Higgs,creative-work,False,False,True,False,False,False,False,False,False,False,"@ Gordon Not all , for example gluons and photons do n ' t interact with the Higgs ."
+635,SHA,group,False,True,False,False,False,False,False,False,False,False,"@ XiongChiamiov While I can not formally prove it , I find it very hard to believe that feeding SHA 1 with unpredictable input would produce predictable output ."
+649,clifford,group,True,False,False,False,False,False,False,False,False,False,I think $ \ delta \ omega $ cannot move freely to the right . It ' s a clifford algebra vulued in this case .
+650,Highschool boy,creative-work,False,False,False,False,False,False,False,False,True,False,ID movie : Highschool boy is bullied into a coma
+651,Fedxa,person,False,False,True,False,True,False,False,False,False,True,"Oh my god , I did n ' t know the differential was a thing . . . That helps so much , thanks ! . And @ Fedxa , if that ' s so , then I ' m really confused . I just put a screenshot of the example where I ' m getting that conclusion from ."
+655,Wildcard,corporation,False,False,True,False,True,False,False,False,False,False,"@ Wildcard if hope you ' ve done the over 8 years it ' s required in most of the western world ' s universities to complete a psycology or psychiatry Bsc + MsC + MIR / PIR Degree for your facts , rather than a internet blog ."
+656,Minkowski,person,False,False,True,False,False,False,False,False,False,True,Schroeder ' s Minkowski Space Integral - Concerns about Wick Rotations
+656,Wick,person,False,False,True,False,False,False,False,False,False,False,Schroeder ' s Minkowski Space Integral - Concerns about Wick Rotations
+657,Gallifreyan,person,False,False,True,False,True,False,False,False,False,False,"@ Gallifreyan , good question ."
+659,Krumia,person,False,False,True,False,True,False,False,False,False,True,@ Krumia : Precisely . This answer is flatly wrong . Resolution power of an optical detector ( eyeball or otherwise ) has nothing to do with the intensity of incident photons ( of a given frequency ) that is needed for it to detect a difference from no light .
+662,Panda,person,False,False,True,False,True,False,False,False,False,False,@ Panda Thanks for tagging that question . My question ' s title was an homage to it . I just was n ' t sure if I should \ how to draw attention to it as well .
+663,Peltier,corporation,False,False,True,False,False,False,False,False,False,False,Need some help understanding Peltier Plates
+686,SSL,corporation,False,True,False,False,False,False,False,False,False,False,"See , that ' s part of the problem . . . it does n ' t defend against these attacks . In the case of a disgruntled employee . . . it would require them to change 1 line of code . . . and the whole system is void the next time you log in . . . and in terms of eve being able to monitor the connection but not change anything . . . that isnt prevented by there "" added security "" . . . its prevented by SSL / TLS ."
+689,Foucault,group,False,False,True,False,False,False,False,False,False,False,What is the connection between the Foucault pendulum and parallel transport ?
+696,SQB,corporation,False,True,False,False,True,False,False,False,False,True,"@ SQB I meant to say it ' s NP hard if we solve the general problem : a sequence of n numbers and a number M that some subsets of the numbers will meet or exceed . However , I believe I may ' ve found a recursive approach that takes only linear time . . . maybe ."
+699,Quidditch,creative-work,False,False,True,False,False,False,False,False,False,False,How long untill Quidditch is played properly ?
+704,YungBang,group,False,False,True,False,True,False,False,False,False,True,"EP 8 : @ YungBang 954 "" I Jumped off the porch in the 8 th or 9 th grade "" https://t.co/nSEqjAl4O8"
+713,StrauberryJam,creative-work,False,False,True,False,True,False,False,False,False,True,RT @ heyimbee : @ StrauberryJam SHE IS DEAD
+728,Umple,corporation,False,False,True,False,False,False,False,False,False,True,"Show HN : Hib — a bionic cycadales , precociously incanted in Umple ."
+729,Gwynstone,person,False,False,True,False,True,False,False,False,False,True,RT @ Gwynstone : Beautiful carved pups are sitting pretty as they dangle from your ears . Just add to your cart and t https://t.co/OBIGoOpwkI
+744,real life,location,True,False,False,False,False,False,False,False,True,False,@ Calfreezy how the act on tinder vs how they are in real life
+752,Black Gay,creative-work,False,False,True,False,False,False,False,False,True,False,RT @ angryblackhoemo : But let ' s go along w / the idea that sex is immoral and that could be a cause for higher HIV diagnoses among Black Gay …
+762,TPM,corporation,False,True,False,False,True,False,False,False,False,False,@ TPM Stop whining a-hole . https://t.co/138JaBHtzg
+787,StoutBoyz,location,False,False,True,False,True,False,False,False,False,True,RT @ StoutBoyz : You already know who finna snitch lmaooooo https://t.co/Ex7KVN1BuB
+788,Smiles,creative-work,False,False,True,False,False,False,False,False,False,False,"Bangkok , Thailand : Land of Smiles - Day 1 # blog # conozcopablo # Travel https://t.co/qxLmN6lGV4"
+801,KnifingTourney,location,False,False,True,False,True,False,False,False,False,True,RT @ KnifingTourney : The Knifing Tourney 2017 Judges . https://t.co/0xLPX96NHA
+805,DumpTrump,product,False,False,True,False,True,False,False,False,False,True,RT @ DumpTrump 22 : # SpicerFacts https://t.co/QgTMuKN7mT
+809,New,product,False,False,True,False,False,False,False,False,False,False,# Good New # Nike Air Jordan 11 XI # Retro Low Cherry Varsity Red 100 % Authentic Size 10 . 5 https://t.co/SnsOc5pEwP … https://t.co/moOb6H9YD8
+809,Retro Low,product,False,False,True,True,False,False,False,False,True,False,# Good New # Nike Air Jordan 11 XI # Retro Low Cherry Varsity Red 100 % Authentic Size 10 . 5 https://t.co/SnsOc5pEwP … https://t.co/moOb6H9YD8
+809,Red,product,False,False,True,False,False,False,False,False,False,False,# Good New # Nike Air Jordan 11 XI # Retro Low Cherry Varsity Red 100 % Authentic Size 10 . 5 https://t.co/SnsOc5pEwP … https://t.co/moOb6H9YD8
+819,WhennBoys,person,False,False,True,False,True,False,False,False,False,True,RT @ WhennBoys : I want a boyfriend who will take me to concerts . . or just a boyfriend . . or just concert tickets . . or concert tickets to see …
+820,Chicas,location,False,False,True,False,True,False,False,False,False,False,RT @ PornHardd : @ 69 sexxxo @ Teddys _ takeover @ irinagomez 60 @ Chicas _ Web @ VirtuAss @ sexotx @ tias _ twiter @ PornHardd @ ophelia 231013 …
+820,twiter,corporation,True,False,False,False,False,False,False,False,False,False,RT @ PornHardd : @ 69 sexxxo @ Teddys _ takeover @ irinagomez 60 @ Chicas _ Web @ VirtuAss @ sexotx @ tias _ twiter @ PornHardd @ ophelia 231013 …
+820,ophelia,location,True,False,False,False,True,False,False,False,False,False,RT @ PornHardd : @ 69 sexxxo @ Teddys _ takeover @ irinagomez 60 @ Chicas _ Web @ VirtuAss @ sexotx @ tias _ twiter @ PornHardd @ ophelia 231013 …
+840,HamillHimself,person,False,False,True,False,True,False,False,False,False,True,I think obi wan Kenobi had short term memory loss when he forgot to mention that Darth is your father and you have a sister @ HamillHimself
+846,Academy,group,False,False,True,False,False,False,False,False,False,False,"“ La La Land ” received 14 Academy Award nominations , tying the record set by the films . . . https://t.co/ubyjCHIWKD by # CNN via @ c 0 nvey"
+869,Sana,person,False,False,True,False,False,False,False,False,False,False,RT @ coppolanat : Sana tu ❤ Reconecta con el Amor . The Angels are Listening : Snatam Kaur sings Suṉi-ai with Ajeet Kaur at . . . https://t.co/…
+870,LCGila,person,False,False,True,False,True,False,False,False,False,True,"@ LCGila 07 @ CuriousCatMe kkkkkkkkkkkkkkk , pqp"
+879,Ima,person,False,False,True,False,False,False,False,False,False,False,@ JiovanniVargas she might just have to . I swear if she denies it when I confront her Ima throw a punch 😂 😂
+886,Meets New Part,creative-work,False,False,True,False,False,False,False,False,True,False,"Seoul- Incheon , South Korea : Old Meets New Part 2 # blog # Featured # conozcopablo # Travel https://t.co/3OzEAUYKjx"
+888,IngrahamAngle,corporation,False,False,True,False,True,False,False,False,False,True,RT @ IngrahamAngle : On my show today @ seanhannity & amp ; I warn @ realDonaldTrump abt staff already leaking to media . https://t.co/RjBWzduYIP
+895,BeatrizDjee,person,False,False,True,False,True,False,False,False,False,True,@ BeatrizDjee MAAX QUE BOM
+897,Don,person,False,False,True,False,False,False,False,False,False,False,RT @ wvucobe : Good luck to @ CoachHuggs and @ WVUhoops tonight ! Don ' t forget it ' s Gold Rush and the pregame light show ! …
+898,Lance 210,person,False,False,True,False,True,True,False,False,True,False,@ Lance 210 I love that prank where you squirted the water on that one guys shoe and he slipped 😂 😂 ! What happened after ?
+904,Golden Eagle,creative-work,False,False,True,False,False,False,False,False,True,False,RT @ audubonsociety : . @ BadlandsNPS is a great place to find climate-endangered birds like the Golden Eagle . https://t.co/shCTBCgPOJ https://…
+908,Don,person,False,False,True,False,False,False,False,False,False,False,"Don ' t worry sissy , I made it 📍 https://t.co/Fm9WB5T6IV"
+911,Lowongan,location,False,False,True,False,False,False,False,False,False,False,Lowongan PT Citilink Indonesia - Recruitment ForFresh Graduate Management Trainee Citilink January 2017 . . . https://t.co/GIGQnl4qTY
+921,Don,person,False,False,True,False,False,False,False,False,False,False,RT @ _ ttgm : Don ' t ever think you got it like that with me cause the moment you do I ' ll show you that you ain ' t have it like you think you do …
+934,Marujk,person,False,False,True,False,True,False,False,False,False,True,@ VroniquePersic 1 @ horttim @ serina _ sgill @ priscillaNK 27 @ janet 23 hbk @ AnaProgl 1 @ Marujk 1 @ Stacy _ WahlLove @ DonnieWahlberg # twug
+935,Dude,person,False,False,True,False,False,False,False,False,False,False,RT @ ThirtySecFights : Dude gets his ass beat for bullying boys nephew https://t.co/QtU8e6s6SK
+947,TheFunnyTeens,creative-work,False,False,True,False,True,False,False,False,False,True,RT @ TheFunnyTeens : best friend starter pack https://t.co/aUQPlTTuP6
+969,KISD,product,False,True,False,False,True,False,False,False,False,False,RT @ KleinISD : The @ KleinISD Daily is out ! https://t.co/KLCfYmZNcC Stories via @ KISD _ Multling
+973,VicMensa,person,False,False,True,False,True,False,False,False,False,True,RT @ VicMensa : Album in the homestretch . . . CLOSE ! 👀 https://t.co/uqz6zPr5l6
+977,NapaPD,location,False,False,True,False,True,False,False,False,False,True,How to start a Neighborhood Watch in # Napa https://t.co/ckMRuatVDD via @ NapaRegister @ NapaPD # NeighborhoodWatch … https://t.co/T3TqJhoCjU
+1009,Instant Party,creative-work,False,False,True,False,False,False,False,False,True,False,# trapmusic # radio Instant Party ! - Horizons https://t.co/yjsUUapTjX
+1022,Gandalf,creative-work,False,False,True,False,False,False,False,False,False,False,@ Black _ Gandalf @ slickjacky I ' ll miss you
+1023,kitttenqueen,creative-work,True,False,False,False,True,False,False,True,False,True,RT @ kitttenqueen : if you live in SoCal stay on the look out ! pls rt ! ! https://t.co/l4znIq66RN
+1037,ZenkiEdgar,group,False,False,True,False,True,False,False,False,False,True,RT @ ZenkiEdgar : @ LadyThriller 69 @ DiamondandSilk @ realDonaldTrump Only a possibly because this dope allowed test to happen . https://t.co/oZ…
+1037,LadyThriller,creative-work,False,False,True,False,True,False,False,False,False,True,RT @ ZenkiEdgar : @ LadyThriller 69 @ DiamondandSilk @ realDonaldTrump Only a possibly because this dope allowed test to happen . https://t.co/oZ…
+1037,DiamondandSilk,creative-work,False,False,True,False,True,False,False,False,False,True,RT @ ZenkiEdgar : @ LadyThriller 69 @ DiamondandSilk @ realDonaldTrump Only a possibly because this dope allowed test to happen . https://t.co/oZ…
+1046,KyState,corporation,False,False,True,True,False,False,False,False,False,True,RT @ ColiDuhh : It ' s been too long 😔 # KyState _ RYS 17 # KyState _ RYS 17 # KyState _ RYS 17 https://t.co/PrFVEFlr12
+1046,KyState,corporation,False,False,True,True,False,False,False,False,False,True,RT @ ColiDuhh : It ' s been too long 😔 # KyState _ RYS 17 # KyState _ RYS 17 # KyState _ RYS 17 https://t.co/PrFVEFlr12
+1086,Caupain 3,creative-work,False,False,True,False,False,True,False,False,True,True,# UC perfect 7 - 7 from the field . Would be 8 if that Caupain 3 counted . @ WCPO
+1105,gamedev,person,True,False,False,True,False,False,False,False,False,False,# Positive # Punk # rock # music https://t.co/3U6eUauSOR @ BaszMM # sport # indiedev # gamedev # NowPlaying # guitar # punkrock https://t.co/BAEqu7olPJ
+1112,WinstonBun,person,False,False,True,False,True,False,False,False,False,True,RT @ CrinkleWuskyCub : # Diaperart For @ WinstonBun I guess he couldnt bring his work pants to work cuz it was still wet : 3 c ! https://t.co/6oZ…
+1124,Sushi,person,False,False,True,False,False,False,False,False,False,False,Jimmy Fallon Makes Blake Shelton Try Sushi # uganda business https://t.co/s2YeAWyFS5
+1126,Hilarious,person,False,False,True,False,True,False,False,False,False,False,"RT @ Hilarious _ Idiot : A relationship is not based on the length of time you spent together , it ' s based on the foundation you built together ."
+1149,Aries,person,False,False,True,False,False,False,False,False,False,False,The waters of doubt can corrode even the strongest of iron wil . . . More for Aries https://t.co/VHrNkvQZiU
+1151,MadamMelanin,person,False,False,True,False,True,False,False,False,False,True,RT @ MadamMelanin : Skai Jackson for Untitled Magazine https://t.co/sO24ZLf3MA
+1157,Genius,corporation,False,False,True,False,True,False,False,False,False,False,RT @ Genius : DJs and producers can now get paid for their SoundCloud mixes 🙏 https://t.co/ovR779rVVr https://t.co/ViWUQUYRCv
+1165,Knot,creative-work,False,False,True,False,False,False,False,False,False,False,"# 152 Chikorita ( Tackle / Grass Knot 8 / 12 / 0 - 44 . 44 % ) None Paramount Dr L 8 J 2 M 7 , 08 : 30 : 00 pm ( 29 m 45 s left ) https://t.co/tQHwbjzXib"
+1172,Marsupilami,product,False,False,True,False,True,False,False,False,False,False,RT @ Marsupilami _ XXI : https://t.co/UkJrPlaq9t
+1208,King,location,False,False,True,False,False,False,False,False,False,False,Madama butterfly in the English pub : for those who loves opera with their pint . — feeling intrigued at King ' s . . . https://t.co/ZYqghgQBYp
+1217,nakbebel,person,True,False,False,False,True,False,False,False,False,True,RT @ nakbebel : https://t.co/nvvC11Jfe9
+1218,VuHaus,location,False,False,True,False,True,False,False,False,False,True,"RT @ nprmusic : Watch @ ChicanoBatman , @ spoontheband and @ TheValerieJune live from # SXSW beginning at 1 p . m . ET via @ VuHaus . …"
+1226,PrimeLeBron,creative-work,False,False,True,False,True,False,False,False,False,True,@ CBSSports @ PrimeLeBron I hate that family .
+1242,Judge,person,False,False,True,False,False,False,False,False,False,False,"RT @ SalHernandez : Brett Baier says Fox News "" loves "" Judge Andrew Napolitano , but that Fox News was not able to verify his ' report ' https://…"

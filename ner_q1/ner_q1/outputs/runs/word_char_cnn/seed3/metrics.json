@@ -1,0 +1,142 @@
+{
+  "variant": "word_char_cnn",
+  "seed": 3,
+  "best_epoch": 6,
+  "n_params": 1539778,
+  "hidden": 200,
+  "train_time_s": 378.1,
+  "config": {
+    "variant": "word_char_cnn",
+    "seed": 3,
+    "emb": "C:\\Users\\ADMIN\\Downloads\\ner_q1\\ner_q1\\embeddings\\glove.twitter.27B.100d.wnut.txt",
+    "word_dim": 100,
+    "char_dim": 30,
+    "char_out": 50,
+    "max_char_len": 30,
+    "hidden": 200,
+    "dropout": 0.5,
+    "unk_replace": 0.5,
+    "optim": "adam",
+    "lr": null,
+    "batch": 16,
+    "epochs": 30,
+    "patience": 5,
+    "clip": 5.0,
+    "no_bio_constraint": false,
+    "max_train": 0,
+    "max_eval": 0,
+    "device": "auto",
+    "threads": 0,
+    "out": null
+  },
+  "dev": {
+    "precision": 0.7213483146067415,
+    "recall": 0.3839712918660287,
+    "f1": 0.5011709601873536,
+    "tp": 321,
+    "n_pred": 445,
+    "n_gold": 836,
+    "surface_precision": 0.7150395778364116,
+    "surface_recall": 0.3627844712182062,
+    "surface_f1": 0.4813499111900533,
+    "per_type": {
+      "corporation": {
+        "precision": 0.2,
+        "recall": 0.08823529411764706,
+        "f1": 0.12244897959183675,
+        "n_gold": 34,
+        "n_pred": 15
+      },
+      "creative-work": {
+        "precision": 0.4,
+        "recall": 0.01904761904761905,
+        "f1": 0.03636363636363637,
+        "n_gold": 105,
+        "n_pred": 5
+      },
+      "group": {
+        "precision": 0.4444444444444444,
+        "recall": 0.10256410256410256,
+        "f1": 0.16666666666666666,
+        "n_gold": 39,
+        "n_pred": 9
+      },
+      "location": {
+        "precision": 0.64,
+        "recall": 0.43243243243243246,
+        "f1": 0.5161290322580645,
+        "n_gold": 74,
+        "n_pred": 50
+      },
+      "person": {
+        "precision": 0.7908309455587392,
+        "recall": 0.5872340425531914,
+        "f1": 0.673992673992674,
+        "n_gold": 470,
+        "n_pred": 349
+      },
+      "product": {
+        "precision": 0.23529411764705882,
+        "recall": 0.03508771929824561,
+        "f1": 0.061068702290076333,
+        "n_gold": 114,
+        "n_pred": 17
+      }
+    }
+  },
+  "test": {
+    "precision": 0.5517241379310345,
+    "recall": 0.2669138090824838,
+    "f1": 0.3597751405371643,
+    "tp": 288,
+    "n_pred": 522,
+    "n_gold": 1079,
+    "surface_precision": 0.5555555555555556,
+    "surface_recall": 0.2617801047120419,
+    "surface_f1": 0.35587188612099646,
+    "per_type": {
+      "corporation": {
+        "precision": 0.2692307692307692,
+        "recall": 0.10606060606060606,
+        "f1": 0.15217391304347827,
+        "n_gold": 66,
+        "n_pred": 26
+      },
+      "creative-work": {
+        "precision": 0.25,
+        "recall": 0.02112676056338028,
+        "f1": 0.03896103896103897,
+        "n_gold": 142,
+        "n_pred": 12
+      },
+      "group": {
+        "precision": 0.5,
+        "recall": 0.09090909090909091,
+        "f1": 0.15384615384615385,
+        "n_gold": 165,
+        "n_pred": 30
+      },
+      "location": {
+        "precision": 0.4409448818897638,
+        "recall": 0.37333333333333335,
+        "f1": 0.4043321299638989,
+        "n_gold": 150,
+        "n_pred": 127
+      },
+      "person": {
+        "precision": 0.6556291390728477,
+        "recall": 0.46153846153846156,
+        "f1": 0.5417236662106704,
+        "n_gold": 429,
+        "n_pred": 302
+      },
+      "product": {
+        "precision": 0.36,
+        "recall": 0.07086614173228346,
+        "f1": 0.11842105263157895,
+        "n_gold": 127,
+        "n_pred": 25
+      }
+    }
+  }
+}

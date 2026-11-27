@@ -1,0 +1,17 @@
+system,group,n,correct,wrong_type,boundary,missed
+byt5,all,1079,375.0,167.0,135.0,402.0
+byt5,unseen_novel,781,283.0,146.0,53.0,299.0
+byt5,unseen_partial,278,76.0,21.0,81.0,100.0
+byt5,oov_train,861,308.0,146.0,103.0,304.0
+byt5,iv_train,218,67.0,21.0,32.0,98.0
+byt5,oov_emb,257,79.0,52.0,23.0,103.0
+byt5,iv_emb,822,296.0,115.0,112.0,299.0
+byt5,spurious_total,158,,,,
+roberta,all,1079,529.0,76.0,78.0,396.0
+roberta,unseen_novel,781,384.0,62.0,32.0,303.0
+roberta,unseen_partial,278,131.0,12.0,46.0,89.0
+roberta,oov_train,861,418.0,65.0,68.0,310.0
+roberta,iv_train,218,111.0,11.0,10.0,86.0
+roberta,oov_emb,257,92.0,10.0,15.0,140.0
+roberta,iv_emb,822,437.0,66.0,63.0,256.0
+roberta,spurious_total,88,,,,

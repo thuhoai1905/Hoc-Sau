@@ -1,0 +1,134 @@
+sent_id,text,pred_type,all_lower,all_upper,title_case,hashtag,mention,has_digit,non_ascii,elongation,multi_token,has_oov_emb_token,sentence
+5,Defence,person,False,False,True,False,False,False,False,False,False,False,"& gt ; * Arrangements are in place to carry the mortal remains of the martyrs to their native places immediately after weather becomes clear , Defence Spokesman Colonel Rajesh Kalia said ."
+9,Colonel,person,False,False,True,False,False,False,False,False,False,False,"“ Arrangements are in place to carry the mortal remains of the martyrs to their native places immediately after weather becomes clear , ” Defence Spokesman Colonel Rajesh Kalia said ."
+11,Swift,person,False,False,True,False,False,False,False,False,False,False,“ Swift action by a few soldiers at the post and timely help from the villagers of Mahazgund ensured saving of six soldiers .
+45,Daily Edge,location,False,False,True,False,False,False,False,False,True,False,"It ' s been a hit out in the world since Fragrant posted it here , Daily Edge Sid a piece too even - https://www.reddit.com/r/ireland/comments/5m6bs8/kerrygolds_african_tv_ads_are_a_little_bit_uhh/"
+47,MetaCanadian,location,False,False,True,False,False,False,False,False,False,True,"Biased , but I think the best part of this is that a MetaCanadian has the top comment ."
+74,Love,person,False,False,True,False,False,False,False,False,False,False,Love Lynda .
+75,Redditor,corporation,False,False,True,False,False,False,False,False,False,False,Here ' s a link to a Redditor ' s experience in Calgary :
+77,Brit,location,False,False,True,False,False,False,False,False,False,False,You ' re speaking from a Brit ' s point of view .
+79,Marengo,location,False,False,True,False,False,False,False,False,False,False,* * submission title * * : Battle underway for return of Napoleon ' s horse Marengo to Ireland
+132,frankly,person,True,False,False,False,False,False,False,False,False,False,Would take Ntep in a heartbeat and frankly Costil and Sagna would fix two of the weakest spots in the team right now .
+164,Muslim,location,False,False,True,False,False,False,False,False,False,False,Most women in Muslim countries are [ happy with their situation ] ( https://www.reddit.com/r/worldnews/comments/54khw0/saudi_women_file_petition_to_end_male/d82ygzg/ ) .
+190,Shiba,location,False,False,True,False,False,False,False,False,False,False,Is it the Shiba Inu extensively described in the top post right now ?
+190,Inu,product,False,False,True,False,False,False,False,False,False,False,Is it the Shiba Inu extensively described in the top post right now ?
+211,Mirror,product,False,False,True,False,False,False,False,False,False,False,[ Live Goal + Replays - AA Mirror HD ] ( https://streamable.com/qlwoq )
+213,Cup,location,False,False,True,False,False,False,False,False,False,False,one of the [ top posts ] ( https://www.reddit.com/r/soccer/comments/5qhlub/world_cup_2002_im_still_standing/?utm_content=title&amp;utm_medium=hot&amp;utm_source=reddit&amp;utm_name=soccer ) on / r / soccer right now is about who is still playing from the 2002 World Cup .
+232,News,location,False,False,True,False,False,False,False,False,False,False,They are having a field day over in News .
+263,Chuck,person,False,False,True,False,False,False,False,False,False,False,Chuck this a read https://www.reddit.com/r/newzealand/wiki/titles
+266,BordNaMonaLisa,person,False,False,True,False,False,False,False,False,False,True,Thanks to u / BordNaMonaLisa for reminding me of this .
+294,Turkish,location,False,False,True,False,False,False,False,False,False,False,* * submission title * * : Adebayor signs for Turkish side Basaksehir
+314,TruFalcon,location,False,False,True,False,False,False,False,False,False,True,"Looking at you , / u / TruFalcon ."
+338,alexwlchan,person,True,False,False,False,True,False,False,False,False,True,@ alexwlchan - You ' re right . I ' ve added it to my answer below .
+412,Always,product,False,False,True,False,False,False,False,False,False,False,Were the Borg Always intended to be a Delta Quadrant power ?
+455,Hamiltonian,person,False,False,True,False,False,False,False,False,False,True,Commutation Relation between the Dirac Hamiltonian and Helicity operator
+484,Horcrux,location,False,False,True,False,False,False,False,False,False,False,Why did n ' t Snape just kill Voldemort to buy more time while the latter was recuperating as a Horcrux ?
+534,Hulk,location,False,False,True,False,False,False,False,False,False,False,"Hi , welcome to the site . You say the Hulk saw ' something messed up ' - do you have any quotes or information from the film that would help explain what is was he actually saw ?"
+551,Borking,person,False,False,True,False,False,False,False,False,False,True,"You do know what Borking means , right ?"
+586,Born- Infeld,person,False,False,True,False,False,False,False,False,True,True,How to derive the equation of motion of Born- Infeld ?
+599,Higgs,person,False,False,True,False,False,False,False,False,False,False,"@ Gordon Not all , for example gluons and photons do n ' t interact with the Higgs ."
+601,Demiguise,location,False,False,True,False,False,False,False,False,False,True,"Not sure about this answer . For me the chapter 21 quote included herein conflicts with the "" probably using a Demiguise "" supposition ( which is bolded at the top ) . “ Ah , but the Third Hallow is a true Cloak of Invisibility , Miss Granger ! I mean to say , it is not . . . woven from Demiguise hair "" . I think your second last paragraph gets to the real crux of the matter ."
+601,Demiguise,location,False,False,True,False,False,False,False,False,False,True,"Not sure about this answer . For me the chapter 21 quote included herein conflicts with the "" probably using a Demiguise "" supposition ( which is bolded at the top ) . “ Ah , but the Third Hallow is a true Cloak of Invisibility , Miss Granger ! I mean to say , it is not . . . woven from Demiguise hair "" . I think your second last paragraph gets to the real crux of the matter ."
+628,CandiedOrange,location,False,False,True,False,True,False,False,False,False,True,"@ CandiedOrange I see a difference here . While exploding bombs or freezing molecules always follow certain chemical and physical laws , human history has witnessed events where perceived equilibrium are broken time after time . Just look at our population and think about what the equilibrium would have been if we were still living in wood and stone age . Or better yet , see how Malthusianism checks out ."
+628,Malthusianism,location,False,False,True,False,False,False,False,False,False,True,"@ CandiedOrange I see a difference here . While exploding bombs or freezing molecules always follow certain chemical and physical laws , human history has witnessed events where perceived equilibrium are broken time after time . Just look at our population and think about what the equilibrium would have been if we were still living in wood and stone age . Or better yet , see how Malthusianism checks out ."
+637,Higgs,person,False,False,True,False,False,False,False,False,False,False,Higgs boson and electroweak gauge boson transformations under CP
+637,boson,location,True,False,False,False,False,False,False,False,False,False,Higgs boson and electroweak gauge boson transformations under CP
+651,Fedxa,location,False,False,True,False,True,False,False,False,False,True,"Oh my god , I did n ' t know the differential was a thing . . . That helps so much , thanks ! . And @ Fedxa , if that ' s so , then I ' m really confused . I just put a screenshot of the example where I ' m getting that conclusion from ."
+655,Wildcard,location,False,False,True,False,True,False,False,False,False,False,"@ Wildcard if hope you ' ve done the over 8 years it ' s required in most of the western world ' s universities to complete a psycology or psychiatry Bsc + MsC + MIR / PIR Degree for your facts , rather than a internet blog ."
+656,Minkowski,person,False,False,True,False,False,False,False,False,False,True,Schroeder ' s Minkowski Space Integral - Concerns about Wick Rotations
+659,Krumia,location,False,False,True,False,True,False,False,False,False,True,@ Krumia : Precisely . This answer is flatly wrong . Resolution power of an optical detector ( eyeball or otherwise ) has nothing to do with the intensity of incident photons ( of a given frequency ) that is needed for it to detect a difference from no light .
+662,Panda,location,False,False,True,False,True,False,False,False,False,False,@ Panda Thanks for tagging that question . My question ' s title was an homage to it . I just was n ' t sure if I should \ how to draw attention to it as well .
+663,Peltier Plates,location,False,False,True,False,False,False,False,False,True,False,Need some help understanding Peltier Plates
+666,Naval,location,False,False,True,False,False,False,False,False,False,False,"@ jpmc 26 It is difficult to objectively say that the ability for the military to accomplish its current mission is diminished . We are only at the point where maintenance has been deferred , flight hours for training have been reduced , and underways for Naval ships have been closely controlled for fuel costs . The consequence of the Military being forced to choose operational tempo over maintenance has not yet been appreciably felt , but the bill can be seen on the horizon with a weather eye ."
+668,Lakebum,location,False,False,True,False,True,False,False,False,False,True,@ Lakebum Please mark this answer as the correct one .
+672,Dynkin,person,False,False,True,False,False,False,False,False,False,True,Interpretation of Dynkin diagrams
+678,Canon,corporation,False,False,True,False,False,False,False,False,False,False,"Might want to note that this Wookipedia excerpt seems to be sourced from a Legends book that had continuity problems to begin with . Not sure what proper Canon sources are for "" detect location of hidden creatures "" ."
+689,Foucault,location,False,False,True,False,False,False,False,False,False,False,What is the connection between the Foucault pendulum and parallel transport ?
+699,Quidditch,location,False,False,True,False,False,False,False,False,False,False,How long untill Quidditch is played properly ?
+704,YungBang 954,location,False,False,True,False,True,True,False,False,True,True,"EP 8 : @ YungBang 954 "" I Jumped off the porch in the 8 th or 9 th grade "" https://t.co/nSEqjAl4O8"
+713,StrauberryJam,person,False,False,True,False,True,False,False,False,False,True,RT @ heyimbee : @ StrauberryJam SHE IS DEAD
+726,WSJ,location,False,True,False,False,True,False,False,False,False,False,"OMB nominee Mick Mulvaney wants changes to Social Security , Medicare https://t.co/4NdBdMXSC3 via @ WSJ"
+729,Gwynstone,location,False,False,True,False,True,False,False,False,False,True,RT @ Gwynstone : Beautiful carved pups are sitting pretty as they dangle from your ears . Just add to your cart and t https://t.co/OBIGoOpwkI
+733,Ubermatik,location,False,False,True,False,True,False,False,False,False,True,@ Ubermatik Anti fascist raccoons are a thing I can dig 👌
+738,Don,person,False,False,True,False,False,False,False,False,False,False,Don ' t judge a tea by its packaging # tea https://t.co/s5cD7cFXF2
+744,Calfreezy,location,False,False,True,False,True,False,False,False,False,True,@ Calfreezy how the act on tinder vs how they are in real life
+754,2,product,False,False,True,False,False,True,False,False,False,False,"# iTECH 2 # technology Bots _ alive kit imbues toy robots with charming , lifelike AI . . . https://t.co/AUQRSUZqy6"
+756,Red,product,False,False,True,False,False,False,False,False,False,False,# corvette # auction 2017 Chevrolet Corvette MSRP $ 102520 Grand Sport 3 LT GPS Leather Torch Red New Navigation … https://t.co/K9TZaaLa7k
+767,hollydollyrazzy,location,True,False,False,False,True,False,False,False,False,True,@ hollydollyrazzy u can always pitch a tent in some swampland !
+777,rootstroye,location,True,False,False,False,True,False,False,False,False,True,@ rootstroye oh omg i forgot you don ' t live in toronto oOPS
+787,StoutBoyz,location,False,False,True,False,True,False,False,False,False,True,RT @ StoutBoyz : You already know who finna snitch lmaooooo https://t.co/Ex7KVN1BuB
+805,DumpTrump,location,False,False,True,False,True,False,False,False,False,True,RT @ DumpTrump 22 : # SpicerFacts https://t.co/QgTMuKN7mT
+809,Retro Low,product,False,False,True,True,False,False,False,False,True,False,# Good New # Nike Air Jordan 11 XI # Retro Low Cherry Varsity Red 100 % Authentic Size 10 . 5 https://t.co/SnsOc5pEwP … https://t.co/moOb6H9YD8
+809,Varsity,product,False,False,True,False,False,False,False,False,False,False,# Good New # Nike Air Jordan 11 XI # Retro Low Cherry Varsity Red 100 % Authentic Size 10 . 5 https://t.co/SnsOc5pEwP … https://t.co/moOb6H9YD8
+810,Igbtryden,location,False,False,True,False,True,False,False,False,False,True,RT @ Igbtryden : “ @ edsheeran : My best friend is getting married today . Mega awesome wicked cool . ” http://t.co/DeqPMdoyoB
+813,GlennTemp,location,False,False,True,False,True,False,False,False,False,True,RT @ dazb 160 : @ GlennTemp @ adidasanorak @ DeadstockUtopia @ OriginalSoleog Indoor Super at the moment . Summer wear !
+813,adidasanorak,location,True,False,False,False,True,False,False,False,False,True,RT @ dazb 160 : @ GlennTemp @ adidasanorak @ DeadstockUtopia @ OriginalSoleog Indoor Super at the moment . Summer wear !
+813,DeadstockUtopia,location,False,False,True,False,True,False,False,False,False,True,RT @ dazb 160 : @ GlennTemp @ adidasanorak @ DeadstockUtopia @ OriginalSoleog Indoor Super at the moment . Summer wear !
+813,Indoor,location,False,False,True,False,False,False,False,False,False,False,RT @ dazb 160 : @ GlennTemp @ adidasanorak @ DeadstockUtopia @ OriginalSoleog Indoor Super at the moment . Summer wear !
+818,OutOfTheSea,location,False,False,True,False,False,False,False,False,False,True,RT @ _ OutOfTheSea _ X : After so many years I do not understand why Barbie and ken don ' t live together
+819,WhennBoys,location,False,False,True,False,True,False,False,False,False,True,RT @ WhennBoys : I want a boyfriend who will take me to concerts . . or just a boyfriend . . or just concert tickets . . or concert tickets to see …
+820,Chicas,location,False,False,True,False,True,False,False,False,False,False,RT @ PornHardd : @ 69 sexxxo @ Teddys _ takeover @ irinagomez 60 @ Chicas _ Web @ VirtuAss @ sexotx @ tias _ twiter @ PornHardd @ ophelia 231013 …
+820,VirtuAss,location,False,False,True,False,True,False,False,False,False,True,RT @ PornHardd : @ 69 sexxxo @ Teddys _ takeover @ irinagomez 60 @ Chicas _ Web @ VirtuAss @ sexotx @ tias _ twiter @ PornHardd @ ophelia 231013 …
+820,twiter,corporation,True,False,False,False,False,False,False,False,False,False,RT @ PornHardd : @ 69 sexxxo @ Teddys _ takeover @ irinagomez 60 @ Chicas _ Web @ VirtuAss @ sexotx @ tias _ twiter @ PornHardd @ ophelia 231013 …
+826,jesusworecrocs,person,True,False,False,False,True,False,False,False,False,True,RT @ jesusworecrocs : This is what happens when you give a baby a vegan smoothie https://t.co/37wHYS3GZq
+837,jellibun,location,True,False,False,False,True,False,False,False,False,True,@ jellibun hmmm i ' ll prob do that next week i gotta secure my seat at all costs 👊
+839,DumpTrump,person,False,False,True,True,False,False,False,False,False,True,The Sheep # poetry # poem # writing # amwriting # words # political # DumpTrump https://t.co/Z6dyLcXlWF
+840,HamillHimself,person,False,False,True,False,True,False,False,False,False,True,I think obi wan Kenobi had short term memory loss when he forgot to mention that Darth is your father and you have a sister @ HamillHimself
+857,soros,person,True,False,False,False,False,False,False,False,False,False,this 1492 trump adventure might not work for trump and this time he cannot blame soros . ! ! ! the wall in mexico . . . https://t.co/D9YOoLLuRq
+868,Juvens 90,location,False,False,True,False,True,True,False,False,True,True,"RT @ Juvens 90 : If you always date people that aren ' t shit , you ' re attracted to ain ' t shit people , cause you ain ' t shit either . . ."
+876,TheLeadCNN,location,False,False,True,False,True,False,False,False,False,True,RT @ TheLeadCNN : . @ jaketapper : There is a reason White House is providing no evidence about voter fraud claim – there is no evidence …
+885,Prettyboy,location,False,False,True,False,True,False,False,False,False,False,RT @ Prettyboy _ flako : Who do yall think would win in a fight ? ?
+888,IngrahamAngle,location,False,False,True,False,True,False,False,False,False,True,RT @ IngrahamAngle : On my show today @ seanhannity & amp ; I warn @ realDonaldTrump abt staff already leaking to media . https://t.co/RjBWzduYIP
+894,DiscoveryRidge,location,False,False,True,True,False,False,False,False,False,True,Judge rules Tamara Lovett guilty of criminal negligence causing her . . . # DiscoveryRidge https://t.co/ro0DxQvUL0
+895,BeatrizDjee,person,False,False,True,False,True,False,False,False,False,True,@ BeatrizDjee MAAX QUE BOM
+897,CoachHuggs,location,False,False,True,False,True,False,False,False,False,True,RT @ wvucobe : Good luck to @ CoachHuggs and @ WVUhoops tonight ! Don ' t forget it ' s Gold Rush and the pregame light show ! …
+897,WVUhoops,location,False,False,True,False,True,False,False,False,False,True,RT @ wvucobe : Good luck to @ CoachHuggs and @ WVUhoops tonight ! Don ' t forget it ' s Gold Rush and the pregame light show ! …
+898,Lance,location,False,False,True,False,True,False,False,False,False,False,@ Lance 210 I love that prank where you squirted the water on that one guys shoe and he slipped 😂 😂 ! What happened after ?
+898,210,product,False,False,True,False,False,True,False,False,False,False,@ Lance 210 I love that prank where you squirted the water on that one guys shoe and he slipped 😂 😂 ! What happened after ?
+904,Golden Eagle,location,False,False,True,False,False,False,False,False,True,False,RT @ audubonsociety : . @ BadlandsNPS is a great place to find climate-endangered birds like the Golden Eagle . https://t.co/shCTBCgPOJ https://…
+916,Bothell,location,False,False,True,True,False,False,False,False,False,False,Student Guest Program # Bothell https://t.co/BrqvFFslAz
+922,northumbriana,location,True,False,False,False,True,False,False,False,False,True,@ WarGit @ northumbriana If Ney had appeared in Marshals uniform he would have been degraded . All his stars and medals torn off into the mud
+922,If,person,False,False,True,False,False,False,False,False,False,False,@ WarGit @ northumbriana If Ney had appeared in Marshals uniform he would have been degraded . All his stars and medals torn off into the mud
+934,VroniquePersic,person,False,False,True,False,True,False,False,False,False,True,@ VroniquePersic 1 @ horttim @ serina _ sgill @ priscillaNK 27 @ janet 23 hbk @ AnaProgl 1 @ Marujk 1 @ Stacy _ WahlLove @ DonnieWahlberg # twug
+934,AnaProgl,person,False,False,True,False,True,False,False,False,False,True,@ VroniquePersic 1 @ horttim @ serina _ sgill @ priscillaNK 27 @ janet 23 hbk @ AnaProgl 1 @ Marujk 1 @ Stacy _ WahlLove @ DonnieWahlberg # twug
+934,Marujk,person,False,False,True,False,True,False,False,False,False,True,@ VroniquePersic 1 @ horttim @ serina _ sgill @ priscillaNK 27 @ janet 23 hbk @ AnaProgl 1 @ Marujk 1 @ Stacy _ WahlLove @ DonnieWahlberg # twug
+973,VicMensa,location,False,False,True,False,True,False,False,False,False,True,RT @ VicMensa : Album in the homestretch . . . CLOSE ! 👀 https://t.co/uqz6zPr5l6
+977,NapaPD,location,False,False,True,False,True,False,False,False,False,True,How to start a Neighborhood Watch in # Napa https://t.co/ckMRuatVDD via @ NapaRegister @ NapaPD # NeighborhoodWatch … https://t.co/T3TqJhoCjU
+978,GOD,person,False,True,False,False,False,False,False,False,False,False,RT @ SouthernHomo : It ' s like y ' all elected that damn Cloyd Rivers account to be president . I swear to GOD I ' d rather have Dory . https://t.co…
+1020,Layla,person,False,False,True,False,False,False,False,False,False,False,Layla Sa 3 ida . . .
+1022,Black,location,False,False,True,False,True,False,False,False,False,False,@ Black _ Gandalf @ slickjacky I ' ll miss you
+1023,kitttenqueen,location,True,False,False,False,True,False,False,True,False,True,RT @ kitttenqueen : if you live in SoCal stay on the look out ! pls rt ! ! https://t.co/l4znIq66RN
+1035,#,location,False,False,True,True,False,False,False,False,False,False,Sat 18 th Mar 00 : 00 : The # Weather in # Glasgow is currently Partly cloudy and 9 C | Max : 11 C Min : 9 C - # MyWeather
+1037,DiamondandSilk,location,False,False,True,False,True,False,False,False,False,True,RT @ ZenkiEdgar : @ LadyThriller 69 @ DiamondandSilk @ realDonaldTrump Only a possibly because this dope allowed test to happen . https://t.co/oZ…
+1042,Kaaaatie,location,False,False,True,False,True,False,False,True,False,True,"RT @ Kaaaatie 4 : I just need a really close friend that has a baby so I can have one but not actually have one , ya know ?"
+1046,ColiDuhh,person,False,False,True,False,True,False,False,False,False,True,RT @ ColiDuhh : It ' s been too long 😔 # KyState _ RYS 17 # KyState _ RYS 17 # KyState _ RYS 17 https://t.co/PrFVEFlr12
+1058,BCraftStorage,location,False,False,True,False,True,False,False,False,False,True,RT @ BCraftStorage : Cast and Director of Moonlight & amp ; Magnolias at the Fly Community Theater Friday and Saturday night 7 pm and . . . https://t…
+1066,Night,creative-work,False,False,True,False,False,False,False,False,False,False,Not feeling Trials tonight so I ' ll more likely stream some H 1 Z 1 and Late Night Battlefield 1 with the homies
+1077,md,person,True,False,False,False,True,False,False,False,False,False,RT @ md _ addam : Typing ' haha ' when you can ' t even smile . Acting like you ' re happy when all you want to do is cry . Tell everyone you ' re okay w …
+1086,UC,location,False,True,False,True,False,False,False,False,False,False,# UC perfect 7 - 7 from the field . Would be 8 if that Caupain 3 counted . @ WCPO
+1086,WCPO,location,False,True,False,False,True,False,False,False,False,True,# UC perfect 7 - 7 from the field . Would be 8 if that Caupain 3 counted . @ WCPO
+1090,Ridge,location,False,False,True,False,False,False,False,False,False,False,Race Recap : Run @ the Ridge 5 K ( 2012 ) - { from my blog archives } # healthybalance https://t.co/bjZAsvcxcs
+1112,CrinkleWuskyCub,location,False,False,True,False,True,False,False,False,False,True,RT @ CrinkleWuskyCub : # Diaperart For @ WinstonBun I guess he couldnt bring his work pants to work cuz it was still wet : 3 c ! https://t.co/6oZ…
+1112,WinstonBun,location,False,False,True,False,True,False,False,False,False,True,RT @ CrinkleWuskyCub : # Diaperart For @ WinstonBun I guess he couldnt bring his work pants to work cuz it was still wet : 3 c ! https://t.co/6oZ…
+1117,JR,person,False,True,False,False,False,False,False,False,False,False,RT @ PauDybala _ JR : # dybalamask could be / podrìa ser / potrebbe essere . . . . https://t.co/Vr8n6CLJGY
+1125,abbykosic,person,True,False,False,False,True,False,False,False,False,True,Aw @ abbykosic I can share with you ❤ https://t.co/J0IbSu8FLh
+1133,mfs,location,True,False,False,False,False,False,False,False,False,False,RT @ curscurs : your standards began to be ignored when u let mfs get comfortable in knowing that another chance will always exist
+1141,Lyla,person,False,False,True,False,False,False,False,False,False,False,14 . Lyla - MANTAN KEKASIH
+1148,rock station,location,True,False,False,False,False,False,False,False,True,False,"Listen to rock station oldies for Free ! : https://t.co/tszy9zHR61 : your listen Pleasure , avec le titre : Joyous"
+1151,MadamMelanin,person,False,False,True,False,True,False,False,False,False,True,RT @ MadamMelanin : Skai Jackson for Untitled Magazine https://t.co/sO24ZLf3MA
+1157,Genius,location,False,False,True,False,True,False,False,False,False,False,RT @ Genius : DJs and producers can now get paid for their SoundCloud mixes 🙏 https://t.co/ovR779rVVr https://t.co/ViWUQUYRCv
+1193,NBCGrimm,location,False,False,True,False,True,False,False,False,False,True,RT @ NBCGrimm : Get ready to woge . A new # Grimm starts NOW on @ NBC . https://t.co/lMQA8aJwzL
+1195,stefondiggs,person,True,False,False,False,True,False,False,False,False,True,RT @ stefondiggs : Throw some more dirt on me but Ima never give up . .
+1196,Independent,location,False,False,True,False,True,False,False,False,False,False,"RT @ Independent : Cutting food for elderly ' most compassionate thing we can do ' , Trump team says https://t.co/waaWhnQ07i"
+1203,TripleUrusai,location,False,False,True,False,True,False,False,False,False,True,"@ TripleUrusai + mind . Just don ' t tell him , ok ? "" A playful laugh left his mouth as he held a finger to it ."
+1208,King,location,False,False,True,False,False,False,False,False,False,False,Madama butterfly in the English pub : for those who loves opera with their pint . — feeling intrigued at King ' s . . . https://t.co/ZYqghgQBYp
+1209,ricardojkay,person,True,False,False,False,True,False,False,False,False,True,RT @ ricardojkay : someone : ur crush is coming act natural me : https://t.co/GkHJoYTgRW
+1218,VuHaus,location,False,False,True,False,True,False,False,False,False,True,"RT @ nprmusic : Watch @ ChicanoBatman , @ spoontheband and @ TheValerieJune live from # SXSW beginning at 1 p . m . ET via @ VuHaus . …"
+1220,NDP,location,False,True,False,True,False,False,False,False,False,False,RT @ WTF _ Eh : @ SheilaGunnReid @ TheRebelTV You nailed it . # NDP # abpoli # Notley https://t.co/xbGXAlz2q9
+1220,Notley,person,False,False,True,True,False,False,False,False,False,True,RT @ WTF _ Eh : @ SheilaGunnReid @ TheRebelTV You nailed it . # NDP # abpoli # Notley https://t.co/xbGXAlz2q9
+1226,PrimeLeBron,location,False,False,True,False,True,False,False,False,False,True,@ CBSSports @ PrimeLeBron I hate that family .
+1227,boujeetuan,person,True,False,False,False,True,False,False,False,False,True,"RT @ boujeetuan : mark : - "" i was in boy scouts i know what im doing ! "" - he dont know what he doing - already started growing weed - s …"
+1228,WhoadieBrees,location,False,False,True,False,True,False,False,False,False,True,RT @ WhoadieBrees : Tatum really Prime Melo in the iso
+1232,MarshmallowDoof,location,False,False,True,False,True,False,False,False,False,True,RT @ MarshmallowDoof : I did drawn the Tiger Mama ★ ★ ★ @ BuxbiArts https://t.co/jjvS2aLyHb
+1232,BuxbiArts,location,False,False,True,False,True,False,False,False,False,True,RT @ MarshmallowDoof : I did drawn the Tiger Mama ★ ★ ★ @ BuxbiArts https://t.co/jjvS2aLyHb
+1242,Judge,person,False,False,True,False,False,False,False,False,False,False,"RT @ SalHernandez : Brett Baier says Fox News "" loves "" Judge Andrew Napolitano , but that Fox News was not able to verify his ' report ' https://…"
